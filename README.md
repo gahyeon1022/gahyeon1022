@@ -32,7 +32,8 @@
 
 | 기간 | 회사 | 직무 |
 |:--|:--| :-- |
-| 2026.09 – 현재 | **LG AI연구원** | Backend Internship |
+| 2026.12 – 현재 | **LG AI연구원** | AI Engineer |
+| 2026.09 – 2026.12 | **LG AI연구원** | Backend Internship |
 | 2026.08 – 2026.09 | **나이스 인베스팅** | Service planning |
 
 ## 🏆 Awards & Papers
