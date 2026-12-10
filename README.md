@@ -32,8 +32,7 @@
 
 | 기간 | 회사 | 직무 |
 |:--|:--| :-- |
-| 2026.12 – 현재 | **LG AI연구원** | AI Engineer |
-| 2026.09 – 2026.12 | **LG AI연구원** | Backend Internship |
+| 2026.09 – 현재 | **LG AI연구원** | Backend Internship |
 | 2026.08 – 2026.09 | **나이스 인베스팅** | Service planning |
 
 ## 🏆 Awards & Papers
@@ -142,7 +141,7 @@
         <img src="https://img.shields.io/badge/Flyway-F48FB1?style=flat-square&logo=flyway&logoColor=white" />
       </p>
       <a href="https://github.com/gahyeon1022/doweb-showcase"><img src="https://img.shields.io/badge/Repo-4F3547?style=for-the-badge&logo=github&logoColor=white" /></a>
-      <a href="https://doum-page.vercel.app/"><img src="https://img.shields.io/badge/Service-D96C96?style=for-the-badge&logo=vercel&logoColor=white" /></a>
+      <a href="https://kmu-doum.vercel.app/"><img src="https://img.shields.io/badge/Service-D96C96?style=for-the-badge&logo=vercel&logoColor=white" /></a>
     </td>
   </tr>
 </table>
